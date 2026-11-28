@@ -1,0 +1,14 @@
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.AssemblyInfoInputs.cache
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.AssemblyInfo.cs
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\bin\Debug\net10.0\BookManagementSystem.exe
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\bin\Debug\net10.0\BookManagementSystem.deps.json
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\bin\Debug\net10.0\BookManagementSystem.runtimeconfig.json
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\bin\Debug\net10.0\BookManagementSystem.dll
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\bin\Debug\net10.0\BookManagementSystem.pdb
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.dll
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\refint\BookManagementSystem.dll
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.pdb
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\BookManagementSystem.genruntimeconfig.cache
+C:\Users\merth\OneDrive\Masaüstü\visual_csharp\BookManagementSystem\obj\Debug\net10.0\ref\BookManagementSystem.dll
